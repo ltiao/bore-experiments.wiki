@@ -1,4 +1,14 @@
-### Effects of L2 regularization
+# Batch
+
+## Synthetic Functions
+
+### High-dimensional
+
+![grid_paper_900x600](https://user-images.githubusercontent.com/1112238/124985451-b5567800-e03a-11eb-8325-9684786e76d3.png)
+
+# Sequential
+
+## Effects of L2 regularization
 
 Effects of L2 regularization coefficient on synthetic benchmarks. 
 
