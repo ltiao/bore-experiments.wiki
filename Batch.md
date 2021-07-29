@@ -98,11 +98,3 @@ g = g.set(yscale="log")
 g = g.set_axis_labels("batch", "best lap time [s]")
 g = g.set_titles(r"{col_name}")
 ```
-
-# Sequential
-
-## Effects of L2 regularization
-
-Effects of L2 regularization coefficient on synthetic benchmarks. 
-
-![grid_paper_900x600](https://user-images.githubusercontent.com/1112238/124861997-e8562880-dfb4-11eb-898f-48f13c40b9f7.png)
