@@ -28,6 +28,7 @@ Notes:
 - Batch size is 10.
 - We're using 0 as the global minimum for all datasets here. In reality, this is nonzero and different for each dataset. 
 - BO-GP LP-EI ran for 40 iterations with 3 repetitions.
+- BO-GP q-KG is missing.
 
 Code:
 ```python
