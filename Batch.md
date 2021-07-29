@@ -125,7 +125,7 @@ Findings:
 1. BO-GP LP-EI performs quite well on these problems, but it's conceivable that QS-BORE could surpass it with a bit of hyperparameter tuning.
 
 Notes:
-- We're using 0 as the global minimum for all datasets here. In reality, this is nonzero and different for each racetrack. 
+- We're using 0 as the global minimum for all racetracks here. In reality, this is nonzero and different for each racetrack. 
 - BO-GP LP-EI ran for 20 iterations.
 - BO-GP q-KG is missing entirely.
 
