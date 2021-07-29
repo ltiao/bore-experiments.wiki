@@ -1,5 +1,8 @@
 # Batch
 
+- Using a batch size of 10
+- Each method is executed with 5 repetitions
+
 ## Synthetic Functions
 
 ### Canonical
@@ -7,7 +10,6 @@
 ![grid_paper_900x600](https://user-images.githubusercontent.com/1112238/127523309-d02510f6-bdde-45fe-9b75-696fd008a0bc.png)
 
 Notes:
-- Batch size is 10.
 - BO-GP LP-EI on the Branin and Six-hump Camel benchmarks ran for 60 iterations but with only 3 repetitions. On all other benchmarks, it ran for 40 iterations with 5 repetitions.
 - BO-GP q-KG ran for 50 iterations with 3 repetitions.
 
@@ -30,9 +32,8 @@ g = g.set_titles(r"{col_name}")
 ![grid_paper_900x600](https://user-images.githubusercontent.com/1112238/124985451-b5567800-e03a-11eb-8325-9684786e76d3.png)
 
 Notes:
-- Batch size is 10.
-- BO-GP LP-EI ran for 40 iterations with 5 repetitions.
-- BO-GP q-KG ran for 50 iterations with 5 repetitions.
+- BO-GP LP-EI ran for 50 iterations.
+- BO-GP q-KG ran for 45 iterations.
 
 ## AutoML
 
@@ -41,10 +42,9 @@ Notes:
 ![grid_paper_900x600](https://user-images.githubusercontent.com/1112238/127516345-c8986d0c-dc0d-4249-bd66-72226c8e063d.png)
 
 Notes:
-- Batch size is 10.
 - We're using 0 as the global minimum for all datasets here. In reality, this is nonzero and different for each dataset. 
 - BO-GP LP-EI ran for 40 iterations with 3 repetitions.
-- BO-GP q-KG is missing.
+- BO-GP q-KG is missing entirely.
 
 Code:
 ```python
