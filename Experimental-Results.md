@@ -1,1 +1,2 @@
-[Batch](batch)
+* [Batch](batch)
+* [Sequential](sequential)
