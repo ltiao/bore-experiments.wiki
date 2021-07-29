@@ -19,7 +19,7 @@ Notes:
 
 Notes:
 - Batch size is 10
-- We're using 0 as the global minimum for all datasets here. In practice, this is a positive number that differs across datasets. 
+- We're using 0 as the global minimum for all datasets here. In practice, this is nonzero and differs across datasets. 
 - BO-GP LP-EI ran for 40 iterations across 3 repetitions
 
 ## Miscellaneous
