@@ -32,7 +32,7 @@ g = sns.relplot(x="batch", y="regret",
                 height=height, aspect=aspect, kind="line",
                 alpha=0.6, legend=legend, data=data)
 g = g.set(yscale="log")
-g = g.set_axis_labels("batch", "regret")  # "best lap time [s]")
+g = g.set_axis_labels("batch", "regret")
 g = g.set_titles(r"dataset -- {col_name}")
 ```
 
