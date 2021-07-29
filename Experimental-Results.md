@@ -29,12 +29,26 @@ g = g.set_titles(r"{col_name}")
 
 ### High-dimensional
 
-![grid_paper_900x600](https://user-images.githubusercontent.com/1112238/124985451-b5567800-e03a-11eb-8325-9684786e76d3.png)
 ![grid_paper_900x600](https://user-images.githubusercontent.com/1112238/127542781-5c22dad2-3242-4526-b8f9-4f0275bc5a52.png)
 
 Notes:
 - BO-GP LP-EI ran for 50 iterations.
 - BO-GP q-KG ran for 45 iterations.
+
+Code:
+```python
+g = sns.relplot(x="batch", y="regret",
+                row="benchmark", col="dimensions",
+                hue="method", 
+                ci=get_ci(ci), err_style="band",
+                facet_kws=dict(sharey=False),
+                height=height, aspect=aspect, kind="line",
+                alpha=0.6, legend=legend, data=data)
+g = g.set(yscale="log")
+g = g.set_axis_labels("batch", "regret") 
+
+g = g.set_titles(r"{row_name} ($D={col_name}$)")
+```
 
 ## AutoML
 
