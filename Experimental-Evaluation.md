@@ -15,7 +15,7 @@ Code:
 ```python
 g = sns.relplot(x="batch", y="regret",
                 col="benchmark", col_wrap=3,
-                hue="method",  # style_order=style_order,
+                hue="method",
                 ci=get_ci(ci), err_style="band",
                 facet_kws=dict(sharey=False),
                 height=height, aspect=aspect, kind="line",
