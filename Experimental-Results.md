@@ -79,7 +79,7 @@ g = g.set_titles(r"dataset -- {col_name}")
 
 ### Racing Line Optimization
 
-![grid_paper_900x600](https://user-images.githubusercontent.com/1112238/127543650-bbe148bb-9b5a-4f99-9a6a-22e495753d6c.png)
+![grid_paper_900x600](https://user-images.githubusercontent.com/1112238/127543999-8f0219e2-2050-4bc6-a3c2-4c98d5247444.png)
 
 Notes:
 - We're using 0 as the global minimum for all datasets here. In reality, this is nonzero and different for each racetrack. 
