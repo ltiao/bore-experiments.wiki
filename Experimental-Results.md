@@ -31,6 +31,8 @@ g = g.set_titles(r"{col_name}")
 
 Notes:
 - Batch size is 10.
+- BO-GP LP-EI ran for 40 iterations with 5 repetitions.
+- BO-GP q-KG ran for 50 iterations with 5 repetitions.
 
 ## AutoML
 
