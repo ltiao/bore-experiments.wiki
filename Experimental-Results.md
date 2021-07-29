@@ -30,6 +30,7 @@ g = g.set_titles(r"{col_name}")
 ### High-dimensional
 
 ![grid_paper_900x600](https://user-images.githubusercontent.com/1112238/124985451-b5567800-e03a-11eb-8325-9684786e76d3.png)
+![grid_paper_900x600](https://user-images.githubusercontent.com/1112238/127542781-5c22dad2-3242-4526-b8f9-4f0275bc5a52.png)
 
 Notes:
 - BO-GP LP-EI ran for 50 iterations.
