@@ -1,5 +1,3 @@
-# Batch
-
 Unless otherwise specified, we are
 - using a batch size of 10, and
 - each method is executed with 5 repetitions
