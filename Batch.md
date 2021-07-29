@@ -1,6 +1,6 @@
 Unless otherwise specified, we are
 - using a batch size of 10, and
-- each method is executed with 5 repetitions
+- each method is executed with 5 repetitions (ideally, we increase this number to a minimum of 20)
 
 ## Synthetic Functions
 
