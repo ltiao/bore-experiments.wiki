@@ -39,7 +39,7 @@ Unless otherwise specified, we are
 ![grid_paper_900x600](https://user-images.githubusercontent.com/1112238/127523309-d02510f6-bdde-45fe-9b75-696fd008a0bc.png)
 
 Findings:
-1. The performance of QS-BORE is particularly compelling on the Goldstein-Price and Six-hump camel problems (what is special about these problems?)
+1. The performance of QS-BORE is particularly compelling on the Goldstein-Price and Six-hump camel problems (what is special about these problems other than being multi-modal?)
 2. Applying SVGD in logit-space consistently works better.
 
 Notes:
