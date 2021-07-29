@@ -12,7 +12,7 @@
 
 ### BOHB Surrogates
 
-![grid_paper_900x600](https://user-images.githubusercontent.com/1112238/127516147-58087770-7dfa-4575-8aea-1c891afef447.png)
+![grid_paper_900x600](https://user-images.githubusercontent.com/1112238/127516345-c8986d0c-dc0d-4249-bd66-72226c8e063d.png)
 
 ## Miscellaneous
 
