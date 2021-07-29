@@ -8,6 +8,8 @@
 
 Notes:
 - Batch size is 10.
+- BO-GP LP-EI on the Branin and Six-hump Camel benchmarks only ran for 3 repetitions but using 60 iterations. On all benchmarks, it ran for 5 repetitions using 40 iterations.
+- BO-GP q-KG ran for 3 repetitions using 50 iterations.
 
 ### High-dimensional
 
@@ -15,7 +17,6 @@ Notes:
 
 Notes:
 - Batch size is 10.
-- BO-GP LP-EI on the Branin and Six-hump Camel benchmarks only ran for 3 repetitions but using 60 iterations. On all benchmarks, it ran for 5 repetitions using 40 iterations.
 
 ## AutoML
 
