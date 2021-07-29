@@ -4,12 +4,18 @@
 
 ### Canonical
 
+![grid_paper_900x600](https://user-images.githubusercontent.com/1112238/127523309-d02510f6-bdde-45fe-9b75-696fd008a0bc.png)
+
+Notes:
+- Batch size is 10.
+
 ### High-dimensional
 
 ![grid_paper_900x600](https://user-images.githubusercontent.com/1112238/124985451-b5567800-e03a-11eb-8325-9684786e76d3.png)
 
 Notes:
 - Batch size is 10.
+- BO-GP LP-EI on the Branin and Six-hump Camel benchmarks only ran for 3 repetitions but using 60 iterations. On all benchmarks, it ran for 5 repetitions using 40 iterations.
 
 ## AutoML
 
@@ -20,7 +26,7 @@ Notes:
 Notes:
 - Batch size is 10.
 - We're using 0 as the global minimum for all datasets here. In reality, this is nonzero and different for each dataset. 
-- BO-GP LP-EI ran for 40 iterations across 3 repetitions.
+- BO-GP LP-EI ran for 40 iterations with 3 repetitions.
 
 Code:
 ```python
