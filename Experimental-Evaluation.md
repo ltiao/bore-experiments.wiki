@@ -14,6 +14,9 @@
 
 ![grid_paper_900x600](https://user-images.githubusercontent.com/1112238/127516345-c8986d0c-dc0d-4249-bd66-72226c8e063d.png)
 
+Notes:
+- BO-GP LP-EI ran for 40 iterations across 3 repetitions
+
 ## Miscellaneous
 
 ### Racing Line Optimization
