@@ -86,6 +86,20 @@ Notes:
 - BO-GP LP-EI ran for 20 iterations.
 - BO-GP q-KG is missing entirely.
 
+Code:
+```python
+g = sns.relplot(x="batch", y="regret",
+                col="benchmark", col_wrap=3,
+                hue="method",
+                ci=get_ci(ci), err_style="band", 
+                facet_kws=dict(sharey=False),
+                height=height, aspect=aspect, kind="line",
+                alpha=0.6, legend=legend, data=data)
+g = g.set(yscale="log")
+g = g.set_axis_labels("batch", "best lap time [s]")
+g = g.set_titles(r"{col_name}")
+```
+
 # Sequential
 
 ## Effects of L2 regularization
