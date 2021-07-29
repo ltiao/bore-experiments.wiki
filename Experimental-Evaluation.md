@@ -11,6 +11,20 @@ Notes:
 - BO-GP LP-EI on the Branin and Six-hump Camel benchmarks ran for 60 iterations but with only 3 repetitions. On all other benchmarks, it ran for 40 iterations with 5 repetitions.
 - BO-GP q-KG ran for 50 iterations with 3 repetitions.
 
+Code:
+```python
+g = sns.relplot(x="batch", y="regret",
+                col="benchmark", col_wrap=3,
+                hue="method",  # style_order=style_order,
+                ci=get_ci(ci), err_style="band",
+                facet_kws=dict(sharey=False),
+                height=height, aspect=aspect, kind="line",
+                alpha=0.6, legend=legend, data=data)
+g = g.set(yscale="log")
+g = g.set_axis_labels("batch", "regret")
+g = g.set_titles(r"{col_name}")
+```
+
 ### High-dimensional
 
 ![grid_paper_900x600](https://user-images.githubusercontent.com/1112238/124985451-b5567800-e03a-11eb-8325-9684786e76d3.png)
