@@ -22,6 +22,20 @@ Notes:
 - We're using 0 as the global minimum for all datasets here. In reality, this is nonzero and different for each dataset. 
 - BO-GP LP-EI ran for 40 iterations across 3 repetitions.
 
+Code:
+```python
+g = sns.relplot(x="batch", y="regret",
+                col="dataset name", col_wrap=3,
+                hue="method",
+                ci=get_ci(ci), err_style="band",
+                facet_kws=dict(sharey=False),
+                height=height, aspect=aspect, kind="line",
+                alpha=0.6, legend=legend, data=data)
+g = g.set(yscale="log")
+g = g.set_axis_labels("batch", "regret")  # "best lap time [s]")
+g = g.set_titles(r"dataset -- {col_name}")
+```
+
 ## Miscellaneous
 
 ### Racing Line Optimization
